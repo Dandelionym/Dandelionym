@@ -5,7 +5,7 @@
 
 <p align="right"> —— <b>Mellen Y.Pu</b> </p>
 <p align="right"><b>Westlake University, Zhejiang University</b> </p>
-<p align="right"><b>wias.ym@gmail.com</b> </p>
+<p align="right"><b>puyingming@westlake.edu.cn</b> </p>
 
 <br/>
 
